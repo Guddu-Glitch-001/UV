@@ -12,3 +12,6 @@ Automated the execution of three Dense Device patterns and the subsequent Device
 * Created an isolated Python environment using uv and configured Domino environment variables for credential management.
 
 Outcome: Automated pattern execution and output generation with minimal manual intervention. Only AFD intake submission and final member submission to the AFD table remain manual.
+* Assisting Ashish with Dense Device pattern execution and submitting the generated member lists to AFD.
+* Worked on a few ad hoc tasks assigned by Anish and Mason last week.
+* Currently focusing on understanding the end-to-end pipeline and trying to execute individual nodes independently in Domino to gain a better understanding of the workflow, troubleshoot errors, and improve error-handling skills.
