@@ -15,3 +15,4 @@ Outcome: Automated pattern execution and output generation with minimal manual i
 * Assisting Ashish with Dense Device pattern execution and submitting the generated member lists to AFD.
 * Worked on a few ad hoc tasks assigned by Anish and Mason last week.
 * Currently focusing on understanding the end-to-end pipeline and trying to execute individual nodes independently in Domino to gain a better understanding of the workflow, troubleshoot errors, and improve error-handling skills.
+I filtered the test members using the PRODVAL filter, but I found some test members with “Troubleshooting” in their names that were not excluded by this filter. Going forward, we will use both filters to ensure that all dummy profiles are excluded.
