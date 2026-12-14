@@ -1,18 +1,1 @@
-I worked on automating the end-to-end BGD intake process. Initially, we had three different patterns generating suspicious member lists, which could contain overlapping members. I automated the execution of these patterns, followed by a deduplication process to ensure that each member appears in only one final output file. Then, I automated the submission of these members to the BGD table using their respective BGD numbers. Finally, I integrated everything through Python and shell scripts and scheduled the complete workflow in Domino.
-Pipeline Understanding & Local Setup Understood the existing pipeline flow and started setting it up locally. Currently working on resolving setup and execution issues.
-Gained hands-on understanding of the pipeline architecture, execution flow, dependencies, and local environment setup.
-Dense Device Pattern Execution & Duplication Automation
 
-Automated the execution of three Dense Device patterns and the subsequent Device Duplication (DD) step through a centralized Python orchestration script.
-
-* Developed a configurable Shell Script (.sh) to trigger the main Python script, supporting execution of individual patterns or all three sequentially, followed by the DD step.
-* Configured scheduled execution in Domino, eliminating manual triggering and AWS login through automated Neptune authentication.
-* Implemented exception handling and logging to capture execution errors and ensure logs are preserved even when execution fails.
-* Automated the movement of all three output files and execution logs to a persistent Artefact folder, ensuring availability after job termination.
-* Created an isolated Python environment using uv and configured Domino environment variables for credential management.
-
-Outcome: Automated pattern execution and output generation with minimal manual intervention. Only AFD intake submission and final member submission to the AFD table remain manual.
-* Assisting Ashish with Dense Device pattern execution and submitting the generated member lists to AFD.
-* Worked on a few ad hoc tasks assigned by Anish and Mason last week.
-* Currently focusing on understanding the end-to-end pipeline and trying to execute individual nodes independently in Domino to gain a better understanding of the workflow, troubleshoot errors, and improve error-handling skills.
-I filtered the test members using the PRODVAL filter, but I found some test members with “Troubleshooting” in their names that were not excluded by this filter. Going forward, we will use both filters to ensure that all dummy profiles are excluded.
