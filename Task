@@ -1,12 +1,10 @@
 
-Hi, good morning everyone.
+Good morning!
 
-So, last week I worked on three things.
+I currently have two ongoing tasks.
 
-First, I got familiar with the NL pipeline and understood its overall workflow.
+First, I’ve started creating rule cards for the patterns and am working on that.
 
-Second, I made some minor fixes in the code.
+Second, I’m working on backtesting P2, as it is generating a high number of false positives. The idea is to backtest and validate it before referring the cases to the Manual Review team, so that we can minimise unnecessary false positives.
 
-And currently, I’m working on trying out different configurations for the pattern runs.
-
-That’s all from my side.
+These are the two things I’m currently working on.
